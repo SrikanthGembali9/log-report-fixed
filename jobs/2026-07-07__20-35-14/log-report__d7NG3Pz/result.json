@@ -1,0 +1,93 @@
+{
+    "id": "a5b17b16-079c-43a0-b430-bd5bbf176230",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__d7NG3Pz",
+    "trial_uri": "file:///Users/srikanthgembali/Downloads/log-report/jobs/2026-07-07__20-35-14/log-report__d7NG3Pz",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "375621e3e601ba365de671cb4dbea83708199d82b8995046ab6c426e8164b650",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__d7NG3Pz",
+        "trials_dir": "jobs/2026-07-07__20-35-14",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "0476f655-28a5-4d4c-aa96-185a03aada63"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__d7ng3pz__env --project-directory /Users/srikanthgembali/Downloads/log-report/environment -f /private/var/folders/m7/0b561nz52mgd9fwbgf8sxcz00000gn/T/tmphsxr13sy/log-report__d7NG3Pz__env-docker-compose-resources.json -f /Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/m7/0b561nz52mgd9fwbgf8sxcz00000gn/T/tmpqv255sn8/docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__d7ng3pz__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 588B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 230B done\n#2 WARN: InvalidDefaultArgInFrom: Default value for ARG python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST> results in empty or invalid base image name (line 1)\n#2 DONE 0.0s\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST>\n\n   2 |     \n\n   3 |     WORKDIR /app\n\n--------------------\n\nfailed to solve: failed to parse stage name \"python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST>\": invalid reference format\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 350, in run\n    await self._prepare()\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 379, in _prepare\n    await self._setup_agent_environment()\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1097, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1103, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"/Users/srikanthgembali/.local/share/uv/python/cpython-3.13.14-macos-aarch64-none/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 865, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 631, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__d7ng3pz__env --project-directory /Users/srikanthgembali/Downloads/log-report/environment -f /private/var/folders/m7/0b561nz52mgd9fwbgf8sxcz00000gn/T/tmphsxr13sy/log-report__d7NG3Pz__env-docker-compose-resources.json -f /Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/m7/0b561nz52mgd9fwbgf8sxcz00000gn/T/tmpqv255sn8/docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__d7ng3pz__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 588B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 230B done\n#2 WARN: InvalidDefaultArgInFrom: Default value for ARG python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST> results in empty or invalid base image name (line 1)\n#2 DONE 0.0s\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST>\n\n   2 |     \n\n   3 |     WORKDIR /app\n\n--------------------\n\nfailed to solve: failed to parse stage name \"python:3.12-slim@sha256:<APPROVED_BASE_IMAGE_DIGEST>\": invalid reference format\n\n. Stderr: None. \n",
+        "occurred_at": "2026-07-07T20:35:17.716277"
+    },
+    "started_at": "2026-07-08T00:35:15.570445Z",
+    "finished_at": "2026-07-08T00:35:18.947680Z",
+    "environment_setup": {
+        "started_at": "2026-07-08T00:35:15.629706Z",
+        "finished_at": "2026-07-08T00:35:17.712206Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

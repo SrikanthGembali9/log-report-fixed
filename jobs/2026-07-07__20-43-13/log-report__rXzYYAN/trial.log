@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__f6f603d0c85e7ee7b930f59f24844ac8: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__rXzYYAN failed: Failed to parse rewards from text file jobs/2026-07-07__20-43-13/log-report__rXzYYAN/verifier/reward.txt

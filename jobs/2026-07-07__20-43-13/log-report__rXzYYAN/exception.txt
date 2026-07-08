@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/verifier/verifier.py", line 73, in _parse_reward_text
+    return {"reward": float(self.trial_paths.reward_text_path.read_text())}
+                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '{"score":1}\n'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 353, in run
+    await self._run()
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 52, in _run
+    await self._run_verifier()
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 105, in _run_verifier
+    self.result.verifier_result = await self._run_shared_verifier(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 527, in _run_shared_verifier
+    return await asyncio.wait_for(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+        verifier.verify(), timeout=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/srikanthgembali/.local/share/uv/python/cpython-3.13.14-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/verifier/verifier.py", line 230, in verify
+    rewards = self._parse_reward_text()
+  File "/Users/srikanthgembali/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/verifier/verifier.py", line 75, in _parse_reward_text
+    raise VerifierOutputParseError(
+    ...<3 lines>...
+    ) from e
+harbor.verifier.verifier.VerifierOutputParseError: Failed to parse rewards from text file jobs/2026-07-07__20-43-13/log-report__rXzYYAN/verifier/reward.txt

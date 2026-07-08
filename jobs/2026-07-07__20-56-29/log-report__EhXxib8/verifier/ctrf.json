@@ -1,0 +1,74 @@
+{
+    "reportFormat": "CTRF",
+    "specVersion": "0.0.0",
+    "timestamp": "2026-07-08T00:56:35.420757+00:00",
+    "generatedBy": "pytest",
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "9.1.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783472195413,
+            "stop": 1783472195420
+        },
+        "environment": {
+            "buildName": "Pytest JSON CTRF Report",
+            "buildNumber": "000",
+            "buildUrl": "https://ctrf.io"
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_json_exists",
+                "status": "passed",
+                "duration": 1,
+                "start": 1783472195417,
+                "stop": 1783472195418,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_json_is_valid_json",
+                "status": "passed",
+                "duration": 0,
+                "start": 1783472195418,
+                "stop": 1783472195418,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests_is_correct",
+                "status": "passed",
+                "duration": 0,
+                "start": 1783472195419,
+                "stop": 1783472195419,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips_is_correct",
+                "status": "passed",
+                "duration": 0,
+                "start": 1783472195419,
+                "stop": 1783472195419,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_is_correct",
+                "status": "passed",
+                "duration": 1,
+                "start": 1783472195419,
+                "stop": 1783472195420,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
